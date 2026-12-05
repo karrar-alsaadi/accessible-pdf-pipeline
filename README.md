@@ -30,7 +30,7 @@ A number is deleted **only if every condition holds**. If anything is doubtful i
 
 Underlines that belong to the number (a thin line inside the number's own box) are removed with it. After each removal the script compares the page's words and drawings before and after, and **stops without writing a file** if anything other than the page number changed.
 
-To switch this off, set `REMOVE_ORIGINAL_NUMBERS = False`.
+To switch this off, set `REMOVE_ORIGINAL_NUMBERS = False` (defined just above `find_original_numbers`).
 
 ### Known limitation
 
@@ -56,7 +56,7 @@ or edit `INPUT_FILE` at the bottom of the script and run `python ocr_to_selected
 
 The output is `lecture_numbered.pdf`, next to the input.
 
-## Settings (top of `ocr_to_selected.py`)
+## Settings (constants in `ocr_to_selected.py`)
 
 | Setting | Default | Meaning |
 |---------|---------|---------|
